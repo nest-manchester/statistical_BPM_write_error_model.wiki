@@ -1,6 +1,7 @@
 # Write Model of BPM Write Errors ##
+This model calculates write error in single layer and Exchange Coupled Composite (ECC) Bit Patterned Media (BPM) islands. It calculates energy barriers from an analytic expression as a function of an applied field and field angle. The calculated energy barrier is used to calculate a probability of the island switching, which is used to determine the available write-window of the system and thus the write error. The various functions of the model have been separated into usable components and examples of their usage have also been given.     
 
-The model used in the rest of this work was developed by Kalezhi et al.[1][2][3]. It avoids the approximations of head fields and island parameter distributions and does not require time intensive micromagnetic simulations over large island populations. This wiki will present the major points of this model, along with examples of use.
+The model was developed by Kalezhi et al.[1][2][3]. It avoids the approximations of head fields and island parameter distributions and does not require time intensive micromagnetic simulations over large island populations. This wiki will present the major points of this model, along with examples of use.
 
 * The model assumes an islands is moving under a head at given velocity, at each point the head field distribution is known and the energy barrier of the island as it passes under the head can be calculated.
 
