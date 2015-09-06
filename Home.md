@@ -11,15 +11,5 @@ The model was developed by Kalezhi et al.[1][2][3]. It avoids the approximations
 
 * Exchange Coupled Composite islands present a more complex case as the calculation of energy barriers as there are two magnetic layers that interact and effective head fields becomes dependant on anisotropy. Therefore these must be calculated differently than in a single layer island.
 
-## Magnetostatic Self Energy#
 
-## Energy Barrier for Single Layer Structures#
-
-## Switching Probability#
-
-## Energy Barrier for Exchange Coupled Structures#
-
-## Switching Field and Coercivity#
-
-## Write-Windows for Bit Patterned Media#
 
