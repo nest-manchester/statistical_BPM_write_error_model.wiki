@@ -9,7 +9,7 @@ The model was developed by Kalezhi et al.[1][2][3]. It avoids the approximations
 
 * At each point the island has a probability of switching, which can be calculated for each head switching position.
 
-* Exchange Coupled Composite islands present a more complex case as the calculation of energy barriers as there are two magnetic layers that interact and effective head fields becomes dependant on anisotropy. Therefore these must be calculated differently than in a single layer island.
+* Exchange Coupled Composite islands present a more complex case as the calculation of energy barriers as there are two magnetic layers that interact and effective head fields becomes dependent on anisotropy. Therefore these must be calculated differently than in a single layer island.
 
 
 
