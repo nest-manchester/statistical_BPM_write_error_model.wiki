@@ -16,7 +16,7 @@ demagnetisation factors are given by:
 
 \\( 1/x^{2} \\)
  
-\\(N_{xx}= \frac{ab}{2\pi V} \int\limits_{x=0}^{\pi}\cos x dx  \int\limits_{\phi_k = 0}^{2\pi} \frac{\cos^2\phi_k} {\sqrt{\cos^2\phi_k + \beta^{-2}\sin^2\phi_k}} d\phi_k \times\int\limits^{t}_{z=0} int\limits_{z'=0}^{t} \frac{(1-\frac{z}{z_0})(1-\frac{z'}{z_0} )}{\sqrt{F(z,z',\phi_k,x)}}dzdz'//)
+\\[N_{xx}= \frac{ab}{2\pi V} \int\limits_{x=0}^{\pi}\cos x dx  \int\limits_{\phi_k = 0}^{2\pi} \frac{\cos^\phi_k} {\sqrt{\cos^2\phi_k + \beta^{-2}\sin^2\phi_k}} d\phi_k \times\int\limits^{t}_{z=0} int\limits_{z'=0}^{t} \frac{(1-\frac{z}{z_0})(1-\frac{z'}{z_0} )}{\sqrt{F(z,z',\phi_k,x)}}dzdz'//]
 
 where 
 
