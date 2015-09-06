@@ -1,0 +1,1 @@
+#Switching Field and Coercivity#
