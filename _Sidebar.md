@@ -1,5 +1,5 @@
 
-# Functions of the Model#
+### Functions of the Model#
 * [Magnetostatic Self Energy](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Magnetostatic-Self-Energy)
 
 * [Energy Barrier for Single Layer Structures](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Energy-Barrier-for-Single-Layer-Structures)
@@ -12,5 +12,5 @@
 
 * [Write Windows for Bit Patterned Media](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Write-Windows-for-Bit-Patterned-Media)
 
-# Examples#
+### Examples#
 * [Easy Examples](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Easy-Examples)
