@@ -1,0 +1,1 @@
+# Magnetostatic Self Energy#
