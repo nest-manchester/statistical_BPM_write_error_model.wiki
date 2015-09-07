@@ -15,4 +15,4 @@
 * [Write Windows for Bit Patterned Media](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Write-Windows-for-Bit-Patterned-Media)
 
 ### Examples#
-* [Examples for demagnetising factors](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Easy-Examples)
+* [Examples for demagnetising factors](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Examples-for-demagnetising-factors)
