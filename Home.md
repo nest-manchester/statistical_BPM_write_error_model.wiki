@@ -12,4 +12,13 @@ The model was developed by Kalezhi et al.[1][2][3]. It avoids the approximations
 * Exchange Coupled Composite islands present a more complex case as the calculation of energy barriers as there are two magnetic layers that interact and effective head fields becomes dependent on anisotropy. Therefore these must be calculated differently than in a single layer island case.
 
 
+***
 
+
+###References#
+
+[1] J. Kalezhi, B. D Belle, and J. J Miles. Dependence of Write-Window on Write Error Rates in Bit Patterned Media. Magnetics, IEEE Transactions on, 46(10):3752–3759, 2010.
+
+[2] J. Kalezhi, J.J. Miles, and B.D. Belle. Dependence of Switching Fields on Island Shape in Bit Patterned Media. Magnetics, IEEE Transactions on, 45(10):3531– 3534, 2009.
+
+[3] J. Kalezhi, S. J. Greaves, Y. Kanai, M. E. Schabes, M. Grobis, and J. J. Miles. A statistical model of write-errors in bit patterned media. Journal of Applied Physics, 111(5):053926, 2012.
