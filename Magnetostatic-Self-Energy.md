@@ -2,28 +2,33 @@
 
 The integral equations used to calculate demagnetising factors were
 determined using Fourier transform approach proposed by Beleggia et al.
-[2]. The thorough derivation of the magnetometric demagnetising factors
-is given by Kalezhi et al. [1]. For a truncated elliptic cone the
+[1]. The thorough derivation of the magnetometric demagnetising factors
+is given by Kalezhi et al. [2]. For a truncated elliptic cone the
 demagnetisation factors are given by:
 
-
- 
-\\[N_{xx}= \frac{ab}{2\pi V} \int\limits_{x=0}^{\pi}\cos x dx  \int\limits_{\phi_k = 0}^{2\pi} \frac{\cos^\phi_k} {\sqrt{\cos^2\phi_k + \beta^{-2}\sin^2\phi_k}} d\phi_k \times\int\limits^{t}_{z=0} int\limits_{z'=0}^{t} \frac{(1-\frac{z}{z_0})(1-\frac{z'}{z_0} )}{\sqrt{F(z,z',\phi_k,x)}}dzdz'//]
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq12739.png)
 
 where 
 
-$$ F(z,z',\phi_k,x) = (z' - z)^2(\cos^2\phi_k + \beta^{-2}\sin^2\phi_k) + a^2((1 - z/z_0)^2+(1 - z'/z_0)^2)
-                       - 2a^2(1 - z/z_0)(1 - z'/z_0)\cos x $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq92451.png)
 
-$$N_{yy}= \frac{ab}{2\pi V \beta^2} \int\limits_{x=0}^{\pi}\cos x dx  \int\limits_{\phi_k = 0}^{2\pi} \frac{\sin^2\phi_k} {\sqrt{\cos^2\phi_k + \beta^{-2}\sin^2\phi_k}} d\phi_k \times\int\limits^{t}_{z=0} \int\limits_{z'=0}^{t} \frac{(1-\frac{z}{z_0})(1-\frac{z'}{z_0} )}{\sqrt{F(z,z',\phi_k,x)}}dzdz'$$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq41348.png)
 
-$$N_{zz} = 1 - N_{xx} - N_{yy}$$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq00847.png)
 
 Where the surface of the truncated elliptic cone is described by
 
-$$ \frac{x^2}{a^2} + \frac{y^2}{b^2} = (1 - z/z_0)^2 $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq45325.png)
 
-Where $$z_o = \frac{t}{1 - a_t/a}$, $$0 <= z <= t, t<= z_0$,
-$$-a<=x<=a$, $$-b<=y<=b$ and $$\beta = b/a$. $$t$ is the height of the truncated cone, $$a_t$ is the
-semi-major axis at the top of the cone, $$a$ is the semi-major axis at the
-bottom, $$b$ is the semi-minor axis, and $$x$, $$y$, $$z$ are the axes.
+Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq03469.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq49348.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq17303.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq14006.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq95406.png). ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq31688.png) is the height of the truncated cone, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq57403.png) is the semi-major axis at the top of the cone, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq33319.png) is the semi-major axis at the bottom, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq44103.png) is the semi-minor axis, and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq37820.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq44458.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq88757.png) are the axes.
+
+
+***
+
+### References#
+[1] M. Beleggia and M. De Graef, “On the computation of the demagnetization tensor field for an arbitrary particle shape using a Fourier space approach,”J. Magn. Magn. Mater., vol. 263, pp. L1–L9, Jul. 2003.
+
+[2] J. Kalezhi, J. J. Miles, and B. D. Belle. "Dependence of switching fields on island shape in bit patterned media." Magnetics, IEEE Transactions on 45.10 (2009): 3531-3534.
+
+
+
