@@ -45,3 +45,8 @@ Where x the normalised parameter with a mean of 1, σ is the standard deviation 
 pswitch var(σ,t) = 1 − Rx∞ =0 exp−(x2 − σx ¯ 2)2exp− Rtt0=0 v(x,t0) dt0 dx σ√2π
 
 Where x_Bar is the expected or average value of the parameter of the island.
+
+
+***
+
+###References#
