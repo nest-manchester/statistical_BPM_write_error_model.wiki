@@ -1,8 +1,8 @@
 # Energy Barrier for Single Layer Structures#
 
-Calculates the energy barrier of a single layer island using the method of calculation given by Kalezhi et al[1]. Energy of coupled composite islands in an applied magnetic field are calculated here assumes that the island is uniformly magnetised and that the change in magnetisation angle
-occurs at the interface.
-For a single layer the energy barrier can be expressed as:
+The energy barrier of a single layer island is calculated using the method given by Kalezhi et al[1]. The applied field and field angle must be known and the model assumes that the island is uniformly magnetised and that the change in magnetisation angle occurs at the interface.
+
+For a single layer the energy can be expressed as:
 
 $$E = KV\sin^2(\theta) - mu_0 M V \cos(\theta - \theta_H) $$
 
