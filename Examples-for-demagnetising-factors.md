@@ -1,5 +1,3 @@
-# Easy Examples#
-
 ## Demagnetising factors#
 This is an example of the using the demagfactors.m function for an elliptic cylinder. An elliptic cylinder has been specified below as a single layer configuration; a truncated elliptic cone or prism could also be specified. All units are assumed to be in SI units, and dimensions are specified in nm.
 
