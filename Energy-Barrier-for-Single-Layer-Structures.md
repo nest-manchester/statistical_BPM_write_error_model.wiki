@@ -1,1 +1,46 @@
 # Energy Barrier for Single Layer Structures#
+
+Calculates the energy barrier of a single layer island using the method of calculation given by Kalezhi et al[1]. Energy of coupled composite islands in an applied magnetic field are calculated here assumes that the island is uniformly magnetised and that the change in magnetisation angle
+occurs at the interface.
+For a single layer the energy barrier can be expressed as:
+
+$$E = KV\sin^2(\theta) - mu_0 M V \cos(\theta - \theta_H) $$
+
+Where $$K$ is the total anisotropy of the material (including shape and crystalline). $$V$ is the layer volume, $$M$ is the saturation magnetisation, $$\theta$ is the polar angles of the magnetisation, $$\theta_H$ is the applied field polar angle and $H$ is the magnitude of the applied field.
+
+The energy can be expressed in reduced units as:
+
+$$ E_{reduced} = 1/2 \sin^2\theta - h \cos(\theta_H - \theta) $$
+
+Where E_reduced = Energy/(mu_0 M_s V H_K^{eff}), h = H/H_K^{eff} is the reduced applied field, \theta is the magnetisation angle and \theta_H is the field angle. The energy barrier can be obtained from the critical points, which are obtained by differentiating E_{reduced} with respect to \theta and setting to
+zero. 
+
+$$ \frac{dE_{reduced}}{d\theta} = \sin\theta\cos\theta - h\sin(\theta_H - \theta) = 0 $$
+
+The energy barrier can be numerically approximated by 
+
+$$ E_{barrier,approx} = \frac{mu_0 V M_s H_a}{2} (1 - \frac{h}{h_K(\theta_H)} )^{0.86 + 1.14 h_k(\theta_H)} $$
+
+Where V is the volume, M_s is the saturation magnetisation, H_a is the anisotropy field, h is the reduced applied field, \theta_H is the applied field angle and 
+$$ h_K(\theta_H) = [\cos^{2/3}\theta_H + \sin^{2/3}\theta_H]^{-3/2} $$
+
+which is the normalised switching field. In reduced units the energy barrier is given here as:
+
+$$E_{barrier,approx} = \frac{1}{2} (1 -\frac{h}{h_K(\theta_H)})^{0.86+1.14h_k(\theta_H)} $$
+
+The energy barrier is thoroughly derived by Kalezhi et al. [p. 106-113,2] and is given here as:
+
+$$ E_{barrier,1} = \frac{s_1 + h\sin\theta_H}{2} \sqrt{2h^2\sin^2\theta_H - \frac{4(h^2-1}{3} - t + \frac{2h\sin\theta_H(h^2\cos^2\theta_H + 1)}{s_1}}$$ 
+ 
+$$ + h\cos\theta_H\sqrt{2h^2\cos^2\theta_H - \frac{4(h^2-1}{3} - t + \frac{2h\cos\theta_H(h^2\sin^2\theta_H + 1)}{sqrt{t + h^2\cos^2\theta_H - (2/3)(h^2-1)}}}$$
+
+where
+
+$$ s_1 = \sqrt{h^2\sin\theta_H + t - \frac{2(h^2-1)}{3}} $$
+
+$$ t = v^{1/3} + w^{1/3} $$
+
+$$ v = \left[h^2\sin\theta_H\cos\theta_H + \sqrt{[h^2\sin\theta_H\cos\theta_H]^2 + [(h^2 - 1)/3]^2}\right]^2$$
+
+$$ w = \left[h^2\sin\theta_H\cos\theta_H - \sqrt{[h^2\sin\theta_H\cos\theta_H]^2 + [(h^2 - 1)/3]^2}\right]^2$$
+
