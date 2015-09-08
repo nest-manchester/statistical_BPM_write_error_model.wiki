@@ -1,4 +1,4 @@
-#Energy Barrier for Exchange Coupled Structures#  
+#Energy Barrier for Exchange Coupled Structures  
 When modelling moves from single layer structures to exchange coupled composite (ECC) structures the energy barrier calculation becomes more complicated. In a single layer structure it can be assumed that there are four magnetisation directions, or stationary points of the total energy [1]. The energy barrier in the single layer case is obtained by the difference between the maximum and minimum energy for a given direction and these can be obtained from the Stoner-Wohlfarth model. In ECC islands energy barriers were obtained from a two-spin approximation of energy, which includes a magnetostatic term that accounts for the interaction between the two layers.
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq35794.png)
