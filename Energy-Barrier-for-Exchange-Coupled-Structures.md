@@ -16,6 +16,10 @@ These can be solved by numerical optimisation near the point of interest. The re
 
 The sdadlepoint can be obtained by iteratively solving the partial derivatives of the energy simultaneously. The energy barrier itself is then the difference in energy between the saddlpoint and minimum [2]. 
 
+***
+
+###References#
+
 
 
  
