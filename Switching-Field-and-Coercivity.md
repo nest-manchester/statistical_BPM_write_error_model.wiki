@@ -2,7 +2,7 @@
 
 Both the switching field and the coercivity of BPM islands are significant properties of this model, or indeed any model of BPM recording. The switching field is defined as the field magnitude at which the energy barrier completely vanishes and the island switches. The coercivity, on the other hand, is defined as the field where the probability of switching at a given temperature and a given time is one half.
 
-The equation of probability of switchingcan be used to calculate the coercivity, which with constant transition rates gives;
+The equation of probability of switching can be used to calculate the coercivity, which with constant transition rates gives;
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Coercivity/hc_search_eq76939.png)
 
