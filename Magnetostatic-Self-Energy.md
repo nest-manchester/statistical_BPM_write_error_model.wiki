@@ -1,4 +1,16 @@
 # Magnetostatic Self Energy#
+In a Stoner-Wohlfarth model of magnetisation orientation switching an island can be represented by a single anisotropy. For a realistic model the switching field must include the effect of both shape and crystalline anisotropy and demagnetising effects, see Chapter 2, Section 2.2.4. For non-ellipsoidal shapes volume averaged demagnetisation factors are needed and have been derived by Kalezhiet al. [1][2,p. 76–104].
+
+The demagnetising factor tensor for an arbitrary shape is expressed as:
+
+XXXXXXXXXXXXXXXXXXX
+
+Where V is the volume of the magnetic particle and the integral of r is over all space. Calculating demagnetising factors from this for a realistic island shape is non-trivial. However, the demagnetising factors can be calculated in Fourier space by the method developed by Belaggia and Graef [3] and adopted for this model [1]. This method assumed the island shape was an arbitrary truncated ellipsoidal cone, which covered shapes from elliptic cones, elliptic cylinders and circular cylinders [1]. This was chosen to be the best approximation for real island shape from [4][5]. In this case we assume that coherent reversal occurs and shape is included by the demagnetising factors.
+
+This gives the demagnetising factors as:
+
+xxxxxx
+
 
 The integral equations used to calculate demagnetising factors were
 determined using Fourier transform approach proposed by Beleggia et al.
@@ -26,9 +38,7 @@ Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/mas
 ***
 
 ### References#
-[1] M. Beleggia and M. De Graef, “On the computation of the demagnetization tensor field for an arbitrary particle shape using a Fourier space approach,”J. Magn. Magn. Mater., vol. 263, pp. L1–L9, Jul. 2003.
 
-[2] J. Kalezhi, J. J. Miles, and B. D. Belle. "Dependence of switching fields on island shape in bit patterned media." Magnetics, IEEE Transactions on 45.10 (2009): 3531-3534.
 
 
 
