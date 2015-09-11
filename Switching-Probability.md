@@ -4,25 +4,25 @@ In order to investigate the writing of data to islands the model must find the p
 
 The starting point will be that for uniaxial anisotropy there are two magnetisation orientations possible, and for a number of single domain islands the time dependence of their magnetisation orientation in one direction is given by:
 
-dn1/dt + (v12 + v21)n1 = v21n 
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq48937.png)
 
 For a large number of islands the equation can be transformed into a probability of the island failing to switch by dividing by the total number of islands.
 
-dp1/dt + (v12(t) + v21(t)) p1 = v21(t)
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq88333.png)
 
-Where p1 = n1/n is the probability of the orientation being in the ‘1’ direction. Integrating by the integrating factor method the above equation becomes;
+Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq98800.png) is the probability of the orientation being in the ‘1’ direction. Integrating by the integrating factor method the above equation becomes;
 
-p1(t) = p1(0)exp−Zt0t=0 v(t0)dt0 + exp−Zt0t=0 v(t0)dt0 Zt0t=0 exp −Zt00t= 0 0 v(t00)dt0v21(t0)dt0 
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq06907.png)
 
 Where v = v12 + v21, which is the total transition rate and the probability p1(0) is the
 probability of state 1 at t = 0. The transition rates are given by;
 
-v12 = f0 exp(−Ebarrier,1(kBT)) 
-v21 = f0 exp(−Ebarrier,2(kBT)) 
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq45081.png)
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq82347.png)
 
-The shallower energy minimum is taken to be orientation 1 and the deeper minimum to be orientation 2. In a viable magnetic recording system the energy barrier between orientation 2 and orientation 1 will be large (≈ 60kBT ) and v21 is extremely small. This allows us to simplify the above equation by ignoring the second term and making v ≈ v12 The switching probability can therefore be given by;
+The shallower energy minimum is taken to be orientation 1 and the deeper minimum to be orientation 2. In a viable magnetic recording system the energy barrier between orientation 2 and orientation 1 will be large (≈ 60kBT ) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq30873.png) is extremely small. This allows us to simplify the above equation by ignoring the second term and making v ≈ v12 The switching probability can therefore be given by;
 
-pswitch(t) = 1 − p1(t) = 1 − exp−Zt0t=0 v(t0)dt0 
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq69328.png)
 
 The transition rate, v, depends on the energy barrier between orientations, which depends on the position of the head relative to the island the head field averaged over the island volume. Any head field distribution can be used here, provided that is averaged over the volume of the island.
 
