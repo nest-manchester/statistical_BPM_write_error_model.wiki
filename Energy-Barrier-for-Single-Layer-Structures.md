@@ -4,9 +4,9 @@ The energy barrier of a single layer island is calculated using the method given
 
 For a single layer the energy can be expressed as:
 
-$$E = KV\sin^2(\theta) - mu_0 M V \cos(\theta - \theta_H) $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq79217.png)
 
-Where $$K$ is the total anisotropy of the material (including shape and crystalline). $$V$ is the layer volume, $$M$ is the saturation magnetisation, $$\theta$ is the polar angles of the magnetisation, $$\theta_H$ is the applied field polar angle and $H$ is the magnitude of the applied field.
+Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq79247.png) is the total anisotropy of the material (including shape and crystalline). ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq05444.png)is the layer volume, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq80523.png) is the saturation magnetisation, $$\theta$ is the polar angles of the magnetisation, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the applied field polar angle and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq93640.png) is the magnitude of the applied field.
 
 The energy can be expressed in reduced units as:
 
