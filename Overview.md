@@ -1,5 +1,6 @@
 The model is made up of a number of functions and their use and placement can be described by the flowchat below. 
 
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/flowchat_model.jpg)
 
 Function: headfield_gen
 Generates the volume averaged head field data for each island shape (truncated elliptic cone, cylinder and prism) and type (single layer or ECC) available to the model. The input is assumed to be a .hed file, which the head field in x,y and z can be extracted from. However the x,y and z head field can be used directly for volume averaging if available. 
