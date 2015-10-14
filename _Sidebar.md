@@ -2,6 +2,10 @@
 * [Home](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki)
 
 ### Functions of the Model#
+ 
+Overview
+
+### The Model in Detail#
 * [Magnetostatic Self Energy](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Magnetostatic-Self-Energy)
 
 * [Energy Barrier for Single Layer Structures](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Energy-Barrier-for-Single-Layer-Structures)
