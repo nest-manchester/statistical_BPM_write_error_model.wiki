@@ -1,9 +1,7 @@
 ###Home#
 * [Home](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki)
 
-### Functions of the Model#
- 
-Overview
+
 
 ### The Model in Detail#
 * [Magnetostatic Self Energy](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Magnetostatic-Self-Energy)
@@ -17,6 +15,10 @@ Overview
 * [Switching Field and Coercivity](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Switching-Field-and-Coercivity)
 
 * [Write Windows for Bit Patterned Media](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Write-Windows-for-Bit-Patterned-Media)
+
+### Functions of the Model#
+ 
+Overview
 
 ### Examples#
 * [Examples for demagnetising factors](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Examples-for-demagnetising-factors)
