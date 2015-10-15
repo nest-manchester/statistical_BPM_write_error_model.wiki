@@ -1,6 +1,6 @@
 The model is made up of a number of functions and their use and place within the code can be described by the flowchat below. 
 
-![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/flowchat_model.jpg)
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/flowchat_model_1.jpg)
 
 ***
 
