@@ -9,30 +9,25 @@ Where V is the volume of the magnetic particle and the integral of r is over all
 
 This gives the demagnetising factors as:
 
-xxxxxx
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq34916.png) 
 
-
-The integral equations used to calculate demagnetising factors were
-determined using Fourier transform approach proposed by Beleggia et al.
-[1]. The thorough derivation of the magnetometric demagnetising factors
-is given by Kalezhi et al. [2]. For a truncated elliptic cone the
-demagnetisation factors are given by:
-
-![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq12739.png)
-
-where 
+where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq33319.png) is the length of the semi-major axis of the island, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq57403.png) is the semi-major axis at the top of the island, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq44103.png) is the length of the semi-minor axis, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq31688.png) is the height of the island, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq03469.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq49348.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq95406.png). And;      
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq92451.png)
 
+Similarly the other demagnetising factors are given by:
+
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq41348.png)
+
+and 
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq00847.png)
 
-Where the surface of the truncated elliptic cone is described by
+The surface of the truncated elliptic cone is described by
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq45325.png)
 
-Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq03469.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq49348.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq17303.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq14006.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq95406.png). ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq31688.png) is the height of the truncated cone, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq57403.png) is the semi-major axis at the top of the cone, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq33319.png) is the semi-major axis at the bottom, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq44103.png) is the semi-minor axis, and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq37820.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq44458.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq88757.png) are the axes.
+Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq17303.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq14006.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq37820.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq44458.png), ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/Demag/demagfactors_eq88757.png) are the axes.
 
 
 ***
