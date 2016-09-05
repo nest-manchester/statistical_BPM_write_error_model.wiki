@@ -1,5 +1,5 @@
 # Magnetostatic Self Energy#
-In a Stoner-Wohlfarth model of magnetisation orientation switching an island can be represented by a single anisotropy. For a realistic model the switching field must include the effect of both shape and crystalline anisotropy and demagnetising effects, see Chapter 2, Section 2.2.4. For non-ellipsoidal shapes volume averaged demagnetisation factors are needed and have been derived by Kalezhiet al. [1][2,p. 76–104].
+In a Stoner-Wohlfarth model of magnetisation orientation switching an island can be represented by a single anisotropy. For a realistic model the switching field must include the effect of both shape and crystalline anisotropy and demagnetising effects. For non-ellipsoidal shapes volume averaged demagnetisation factors are needed and have been derived by Kalezhiet al. [1][2,p. 76–104].
 
 The demagnetising factor tensor for an arbitrary shape is expressed as:
 
