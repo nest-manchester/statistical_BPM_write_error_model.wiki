@@ -19,21 +19,21 @@ zero.
 
 The energy barrier can be numerically approximated by 
 
-![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq11867.png)
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_eq00902.png)
 
-Where![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq05444.png) is the volume, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq80523.png) is the saturation magnetisation, H_a is the anisotropy field, h is the reduced applied field, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the applied field angle and 
+Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq05444.png) is the volume, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq80523.png) is the saturation magnetisation, H_a is the anisotropy field, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq87656.png) is the reduced applied field, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the applied field angle and 
 
-$$ h_K(\theta_H) = [\cos^{2/3}\theta_H + \sin^{2/3}\theta_H]^{-3/2} $$
+
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq43340.png)
 
 which is the normalised switching field. In reduced units the energy barrier is given here as:
 
-$$E_{barrier,approx} = \frac{1}{2} (1 -\frac{h}{h_K(\theta_H)})^{0.86+1.14h_k(\theta_H)} $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_eq11867.png)
 
 The energy barrier is thoroughly derived by Kalezhi et al. [p. 106-113,2] and is given here as:
 
-$$ E_{barrier,1} = \frac{s_1 + h\sin\theta_H}{2} \sqrt{2h^2\sin^2\theta_H - \frac{4(h^2-1}{3} - t + \frac{2h\sin\theta_H(h^2\cos^2\theta_H + 1)}{s_1}}$$ 
- 
-$$ + h\cos\theta_H\sqrt{2h^2\cos^2\theta_H - \frac{4(h^2-1}{3} - t + \frac{2h\cos\theta_H(h^2\sin^2\theta_H + 1)}{sqrt{t + h^2\cos^2\theta_H - (2/3)(h^2-1)}}}$$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_eq86034.png)
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_eq0800.png)
 
 where
 
