@@ -6,22 +6,23 @@ For a single layer the energy can be expressed as:
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq79217.png)
 
-Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq79247.png) is the total anisotropy of the material (including shape and crystalline). ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq05444.png)is the layer volume, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq80523.png) is the saturation magnetisation, $$\theta$ is the polar angles of the magnetisation, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the applied field polar angle and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq93640.png) is the magnitude of the applied field.
+Where ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq79247.png) is the total anisotropy of the material (including shape and crystalline). ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq05444.png)is the layer volume, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq80523.png) is the saturation magnetisation, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq18343.png) is the polar angles of the magnetisation, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the applied field polar angle and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq93640.png) is the magnitude of the applied field.
 
 The energy can be expressed in reduced units as:
 
-$$ E_{reduced} = 1/2 \sin^2\theta - h \cos(\theta_H - \theta) $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq61887.png)
 
-Where E_reduced = Energy/(mu_0 M_s V H_K^{eff}), h = H/H_K^{eff} is the reduced applied field, \theta is the magnetisation angle and \theta_H is the field angle. The energy barrier can be obtained from the critical points, which are obtained by differentiating E_{reduced} with respect to \theta and setting to
+Where E_reduced = Energy/(mu_0 M_s V H_K^{eff}), h = H/H_K^{eff} is the reduced applied field, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq18343.png) is the magnetisation angle and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the field angle. The energy barrier can be obtained from the critical points, which are obtained by differentiating E_{reduced} with respect to ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq18343.png) and setting to
 zero. 
 
-$$ \frac{dE_{reduced}}{d\theta} = \sin\theta\cos\theta - h\sin(\theta_H - \theta) = 0 $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq96396.png)
 
 The energy barrier can be numerically approximated by 
 
-$$ E_{barrier,approx} = \frac{mu_0 V M_s H_a}{2} (1 - \frac{h}{h_K(\theta_H)} )^{0.86 + 1.14 h_k(\theta_H)} $$
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_eq11867.png)
 
-Where V is the volume, M_s is the saturation magnetisation, H_a is the anisotropy field, h is the reduced applied field, \theta_H is the applied field angle and 
+Where![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq05444.png) is the volume, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq80523.png) is the saturation magnetisation, H_a is the anisotropy field, h is the reduced applied field, ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq59033.png) is the applied field angle and 
+
 $$ h_K(\theta_H) = [\cos^{2/3}\theta_H + \sin^{2/3}\theta_H]^{-3/2} $$
 
 which is the normalised switching field. In reduced units the energy barrier is given here as:
