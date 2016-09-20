@@ -18,6 +18,3 @@
 
 ### Functions of the Model#
 * [Overview](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Overview)
-
-### Examples#
-* [Examples for demagnetising factors](https://github.com/jetalbot/statistical_BPM_write_error_model/wiki/Examples-for-demagnetising-factors)
